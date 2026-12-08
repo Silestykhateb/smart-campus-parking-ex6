@@ -3,7 +3,7 @@
 ## Team Details
 * **Student 1:** [Osama Asadi] | [324238559]
 * **Student 2:** [Silesty Khateb] | [314986688]
-* **GitHub Repository:** [https://github.com/your-username/smart-campus-parking-ex6]
+* **GitHub Repository:** [https://github.com/Silestykhateb/smart-campus-parking-ex6]
 * **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
 
 ## 4-Layer System Architecture
